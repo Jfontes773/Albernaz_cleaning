@@ -26,7 +26,7 @@
       if(d.get('_honey'))return;
       var btn=f.querySelector('button[type=submit]');btn.disabled=true;
       fetch('https://formsubmit.co/ajax/cleaningalbernaz@gmail.com',{method:'POST',headers:{'Accept':'application/json'},body:d})
-        .then(function(r){if(!r.ok)throw 0;f.style.display='none';document.getElementById('ok').style.display='block';window.scrollTo({top:f.parentNode.offsetTop-100,behavior:'smooth'})})
+        .then(function(r){return r.json().then(function(j){if(!r.ok||!(j&&(j.success===true||j.success==='true')))throw 0;return j})}).then(function(){f.style.display='none';document.getElementById('ok').style.display='block';window.scrollTo({top:f.parentNode.offsetTop-100,behavior:'smooth'})})
         .catch(function(){btn.disabled=false;alert(lang==='en'?'Sending failed. Please email or WhatsApp us.':'Verzenden mislukt. Stuur ons een e-mail of WhatsApp-bericht.')});
     });
   });

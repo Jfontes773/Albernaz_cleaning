@@ -1,0 +1,39 @@
+/* Ajustes pedidos pela cliente */
+/* Home: título do hero um pouco menor */
+.hero h1.h1-sm{font-size:clamp(1.6rem,3vw,2.3rem)}
+/* Rodapé: logo maior */
+footer.site img{width:220px;max-width:100%;height:auto}
+
+/* ===== iPhone / telas pequenas (iPhone SE 375px até Pro Max 430px) ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img{max-width:100%;height:auto}
+
+@media (max-width:430px){
+  /* Títulos mais compactos */
+  h1,.hero h1,.hero h1.h1-sm{font-size:1.65rem;line-height:1.2}
+  h2{font-size:1.4rem;line-height:1.25}
+  h3{font-size:1.1rem}
+
+  /* Textos longos (ex.: Onze geschiedenis) mais confortáveis de ler */
+  main p{font-size:1rem;line-height:1.6}
+  .narrow p{text-align:left}
+
+  /* Imagem do hero ocupa a largura toda sem estourar */
+  .hero img{width:100%;height:auto}
+
+  /* Botões em largura total, fáceis de tocar */
+  .btns{flex-direction:column;align-items:stretch}
+  .btns .btn{width:100%;text-align:center;box-sizing:border-box}
+
+  /* Cards em uma coluna */
+  .grid.g2,.grid.g3,.grid.g4,.grid.e2{grid-template-columns:1fr}
+
+  /* Página de contato: formulário e dados empilhados */
+  .grid[style*="1.5fr"]{grid-template-columns:1fr !important;gap:32px !important}
+
+  /* Campos com 16px evitam o zoom automático do iPhone ao tocar */
+  input,select,textarea{font-size:16px}
+
+  /* Rodapé */
+  footer.site img{width:160px}
+}
