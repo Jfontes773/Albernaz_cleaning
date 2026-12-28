@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://albernazcleaning.nl/sitemap.xml
